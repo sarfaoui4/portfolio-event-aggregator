@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+data/raw/*
+data/cleaned/*
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/samples/.gitkeep
+.DS_Store
+venv/
+.idea/
+.vscode/
+*.log
+*.csv
+*.json
+*.ics
